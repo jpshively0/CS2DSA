@@ -108,3 +108,66 @@ Algorithm DFS(v: vertex; G:Graph)​
 
 ![alt text](./images/example3.png)
 
+### Breadth first search (BFS)
+- Start at vertx *v* - mark as reached
+- vertex *v* as yet is unexplored
+- When all the verticies adjacent to it (connected by an edge) have been visited,
+v has been explored
+- Collect all the unvisited nodes next to to *v* and add them to a list
+- Take a node from list and repeat 
+- When there is none left in the list all have been explored
+- This yeilds the set of nodes reachable from the start with vertex *v*
+
+Algorithm BFS(v: vertex; G:Graph) {​
+
+visited[v] = 1;​
+
+u=v;​
+
+MakeEmpty(Q);​
+
+Insert(Q; v);​
+
+while(Not IsEmpty(Q)) {​
+
+    for all vertices w adjacent to u{​
+
+    if(Visited[w] == 0){​
+
+     Insert(Q; w);visited[w] = 1;}​
+
+      }​
+
+    if(Not IsEmpty(Q)) u=Delete(Q);​
+
+    }​
+
+ } ​
+
+ - Algorithim conducts a breadth first search of G
+    - Starting with vertex *v*
+- initially all visited [i] = 0;
+- A vertex if visited is marked by setting visited[i] = 1
+- Create a queue Q from current vertex u
+- Insert all unvisisted adjacent verticies into Q
+- Delete u from Q, which becomes current vertice
+- Repeat above until q is empty
+
+
+
+## Difference between DFS and BFS
+- Breadth first vs. Depth first
+    - BFS: A node is fully explored before the next can begin
+    - DFS: Exploration is suspended as soon as a new node is reached
+- Both are of O(*n*) complexity 
+    - So when to use?
+        - BFS is better at finding the shortest path to a node
+        - DFS is better at answering connectivity queries 
+
+
+## Applications
+- Web spiders
+    - Use a web graph
+        - a web page is a node
+        - A edge between two nodes if a link points to another web page
+    - Either DFS or BFS can be used to crawl the web
