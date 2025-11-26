@@ -1,0 +1,25 @@
+digraph g{
+    //creation of nodes
+    q0, q1 q2[shape=doublecircle] n0 [label="",shape=circle,height=0.025,width=0.025, style = filled, fillcolor = black]
+
+    
+    //q0 node arrows and labels
+    n0 -> q0 [arrowtail = "dot"]
+    q0 -> q1 [label ="a"]
+    q0 -> q0 [label = "b"]
+    
+
+    //q1 node arrows and labels
+    q1  -> q0[label = "a"]
+    q1  -> q2[label = "b"]
+
+    //q2 node arrows and labels
+    q2  -> q1[label = "a"]
+    q2  -> q0[label = "c"]
+
+
+
+
+}
+
+
