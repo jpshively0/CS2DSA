@@ -1,0 +1,20 @@
+digraph g{
+
+    //creation of nodes
+    A, B, C, D, E, F n0 [label="",shape=circle,height=0.025,width=0.025, style = filled, fillcolor = black]
+
+    
+    //A node arrows and labels
+    A->D [weight = 19]
+    A->E [weight = 23]
+    A->F [weight = 19]
+
+    //B node arrows and labels
+    B -> C 
+
+
+
+
+}
+
+

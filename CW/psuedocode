@@ -1,0 +1,34 @@
+Algorithm DFA_to_DOT(transition_function, accepting_states)
+
+  
+  //  inputs
+  //  transition_function: Array representing the transtion function
+  // accepting_states: Array of boolean values
+
+
+
+  dot_content = ""
+
+  //  header
+  dot_content = dot_content + "diagraph DFA {\n"
+  dot_content = dot_content + " node [shape = circle];\n"
+  dot_content = dot_content + "\n"
+
+  //  iteration through states
+  for each state in all states:
+    dot_content = dot_content +  " " + state + ";\n"
+    if accepting_states[state] == true;
+      dot_content = dot_content + " " + state + " [style = filled, fillcolor=green];\n"
+
+  //   iterate through transitions
+  for each state in all states:
+    for each input in alphabet: //assuming that the alphabet is known
+      let next_state = transition_function[state][input]
+      if next_state != -1: 
+        dot_content = dot_content + " " + state + " -> " + next_state + ";\n"
+
+
+  //  closing graph
+  dot_content = dot_content "\n}"
+
+  return dot_content  

@@ -10,12 +10,12 @@ digraph g{
     
 
     //q1 node arrows and labels
-    q1  -> q0[label = "a"]
-    q1  -> q2[label = "b"]
+    q1 -> q0[label = "a"]
+    q1 -> q2[label = "b"]
 
     //q2 node arrows and labels
-    q2  -> q1[label = "a"]
-    q2  -> q0[label = "c"]
+    q2 -> q1[label = "a"]
+    q2 -> q0[label = "c"]
 
 
 
